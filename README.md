@@ -4,10 +4,10 @@
 </picture>
 
 ### Android clients
-[**Faceboost**](https://github.com/Ufoex/Faceboost) is a Facebook client without ads, with reel controls and Material You themes. [**Instaboost**](https://github.com/Ufoex/Instaboost) is a light Instagram client with a better reel viewer. [**Spotiboost**](https://github.com/Ufoex/Spotiboost) wraps the Spotify web player in GeckoView with background playback and lock-screen controls.
+[**Faceboost**](https://github.com/Ufoex/Faceboost), [**Instaboost**](https://github.com/Ufoex/Instaboost) and [**Spotiboost**](https://github.com/Ufoex/Spotiboost) are light clients for Facebook, Instagram and Spotify, without ads and with extra features. Spotiboost does for Spotify what Spicetify does on desktop.
 
 ### Ports and emulation
-[**ctr-native-fusion**](https://github.com/Ufoex/ctr-native-fusion) runs Crash Team Racing natively on Linux, Windows and Android. [**azahar**](https://github.com/Ufoex/azahar) streams the 3DS bottom screen over the network, and [**azahar-viewer**](https://github.com/Ufoex/azahar-viewer) shows it on a second phone with touch sent back.
+[**ctr-native-fusion**](https://github.com/Ufoex/ctr-native-fusion) runs Crash Team Racing natively on Linux, Windows and Android. [**azahar**](https://github.com/Ufoex/azahar) streams the 3DS bottom screen over the network, and [**azahar-viewer**](https://github.com/Ufoex/azahar-viewer) simulates the 3DS touch screen on a second phone.
 
 ### Tools
-[**editor-pdf**](https://github.com/Ufoex/editor-pdf) searches and replaces text in a PDF with a preview. [**terminal-backdrop**](https://github.com/Ufoex/terminal-backdrop) puts a live terminal effect behind a transparent terminal.
+[**editor-pdf**](https://github.com/Ufoex/editor-pdf) edits the text of a PDF. [**terminal-backdrop**](https://github.com/Ufoex/terminal-backdrop) gives a transparent terminal animated backgrounds.

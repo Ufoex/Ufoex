@@ -16,52 +16,52 @@ text{font-family:Georgia,'Times New Roman',serif}
 <text class="ink" x="60" y="104" font-size="56" letter-spacing="-1">Leonardo Uriel</text>
 <text class="muted" x="60" y="150" font-size="22" font-style="italic">I make software run where it wasn't meant to.</text>
 <g class="row" style="--d:.2s">
- <text class="ink o" x="60" y="226" font-size="19">Spotify web player</text>
+ <text class="ink o" x="60" y="226" font-size="19">Spotify</text>
  <path class="line" d="M290 220H350"/>
  <circle class="dot" cx="290" cy="220" r="3.5"/>
- <text class="ink t" x="370" y="226" font-size="19">Android, in the background</text>
+ <text class="ink t" x="370" y="226" font-size="19">like Spicetify, no ads</text>
  <text class="acc t" x="820" y="226" font-size="14" text-anchor="end">Spotiboost</text>
 </g>
 <g class="row" style="--d:.6s">
- <text class="ink o" x="60" y="256" font-size="19">Instagram reels</text>
+ <text class="ink o" x="60" y="256" font-size="19">Instagram</text>
  <path class="line" d="M290 250H350"/>
  <circle class="dot" cx="290" cy="250" r="3.5"/>
- <text class="ink t" x="370" y="256" font-size="19">a lighter, faster client</text>
+ <text class="ink t" x="370" y="256" font-size="19">light, no ads, extra features</text>
  <text class="acc t" x="820" y="256" font-size="14" text-anchor="end">Instaboost</text>
 </g>
 <g class="row" style="--d:1.0s">
  <text class="ink o" x="60" y="286" font-size="19">Facebook</text>
  <path class="line" d="M290 280H350"/>
  <circle class="dot" cx="290" cy="280" r="3.5"/>
- <text class="ink t" x="370" y="286" font-size="19">Android, without the ads</text>
+ <text class="ink t" x="370" y="286" font-size="19">light, no ads, extra features</text>
  <text class="acc t" x="820" y="286" font-size="14" text-anchor="end">Faceboost</text>
 </g>
 <g class="row" style="--d:1.4s">
- <text class="ink o" x="60" y="316" font-size="19">3DS bottom screen</text>
+ <text class="ink o" x="60" y="316" font-size="19">3DS touch screen</text>
  <path class="line" d="M290 310H350"/>
  <circle class="dot" cx="290" cy="310" r="3.5"/>
- <text class="ink t" x="370" y="316" font-size="19">a second phone</text>
+ <text class="ink t" x="370" y="316" font-size="19">simulated on a second phone</text>
  <text class="acc t" x="820" y="316" font-size="14" text-anchor="end">azahar, azahar-viewer</text>
 </g>
 <g class="row" style="--d:1.8s">
  <text class="ink o" x="60" y="346" font-size="19">Crash Team Racing</text>
  <path class="line" d="M290 340H350"/>
  <circle class="dot" cx="290" cy="340" r="3.5"/>
- <text class="ink t" x="370" y="346" font-size="19">Linux, Windows, Android</text>
+ <text class="ink t" x="370" y="346" font-size="19">native on Linux, Windows, Android</text>
  <text class="acc t" x="820" y="346" font-size="14" text-anchor="end">ctr-native-fusion</text>
 </g>
 <g class="row" style="--d:2.2s">
- <text class="ink o" x="60" y="376" font-size="19">A PDF</text>
+ <text class="ink o" x="60" y="376" font-size="19">PDF</text>
  <path class="line" d="M290 370H350"/>
  <circle class="dot" cx="290" cy="370" r="3.5"/>
- <text class="ink t" x="370" y="376" font-size="19">text you can edit</text>
+ <text class="ink t" x="370" y="376" font-size="19">edit its text</text>
  <text class="acc t" x="820" y="376" font-size="14" text-anchor="end">editor-pdf</text>
 </g>
 <g class="row" style="--d:2.6s">
- <text class="ink o" x="60" y="406" font-size="19">Your terminal</text>
+ <text class="ink o" x="60" y="406" font-size="19">Terminal</text>
  <path class="line" d="M290 400H350"/>
  <circle class="dot" cx="290" cy="400" r="3.5"/>
- <text class="ink t" x="370" y="406" font-size="19">see-through</text>
+ <text class="ink t" x="370" y="406" font-size="19">animated backgrounds</text>
  <text class="acc t" x="820" y="406" font-size="14" text-anchor="end">terminal-backdrop</text>
 </g>
 </svg>
