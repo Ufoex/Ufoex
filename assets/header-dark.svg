@@ -1,71 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" role="img" aria-label="Leonardo Uriel. I make software run where it wasn't meant to.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" role="img" aria-label="Leonardo Uriel. I make software run where it wasn't meant to. Spotify web player to Android; Instagram reels to a lighter client; Facebook to Android without ads; 3DS bottom screen to a second phone; Crash Team Racing to Linux, Windows and Android; a PDF to editable text; your terminal to see-through.">
 <style>
 text{font-family:Georgia,'Times New Roman',serif}
 .ink{fill:#E6EAF0}.muted{fill:#8B96A5}.acc{fill:#7DA2FF}
-.line{stroke:#8B96A5;stroke-width:1.5;stroke-dasharray:120;stroke-dashoffset:120;fill:none}
+.line{stroke:#8B96A5;stroke-width:1.5;stroke-dasharray:60;fill:none}
 .dot{fill:#7DA2FF;opacity:0}
-.p{opacity:0;animation:slot 21s infinite;animation-delay:var(--d)}
-.p .line{animation:draw 21s infinite;animation-delay:var(--d)}
-.p .dot{animation:move 21s infinite;animation-delay:var(--d)}
-.p .dest{opacity:0;animation:arrive 21s infinite;animation-delay:var(--d)}
-@keyframes slot{0%{opacity:0}1.5%{opacity:1}12.5%{opacity:1}14.3%{opacity:0}100%{opacity:0}}
-@keyframes draw{0%,3%{stroke-dashoffset:120}7%,100%{stroke-dashoffset:0}}
-@keyframes move{0%,3%{opacity:1;transform:translateX(0)}7%{opacity:1;transform:translateX(120px)}8%,100%{opacity:0;transform:translateX(120px)}}
-@keyframes arrive{0%,7%{opacity:0}10%,100%{opacity:1}}
-@media (prefers-reduced-motion:reduce){
- .p,.p .line,.p .dot,.p .dest{animation:none}
- .p0{opacity:1}.p0 .line{stroke-dashoffset:0}.p0 .dest{opacity:1}
-}
+.row .o{animation:fade .4s both;animation-delay:var(--d)}
+.row .line{animation:draw .5s both;animation-delay:calc(var(--d) + .15s)}
+.row .dot{animation:move .5s both;animation-delay:calc(var(--d) + .15s)}
+.row .t{animation:fade .4s both;animation-delay:calc(var(--d) + .6s)}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes draw{from{stroke-dashoffset:60}to{stroke-dashoffset:0}}
+@keyframes move{0%{opacity:0;transform:translateX(0)}2%{opacity:1;transform:translateX(0)}85%{opacity:1;transform:translateX(60px)}100%{opacity:0;transform:translateX(60px)}}
+@media (prefers-reduced-motion:reduce){.row *{animation:none!important}}
 </style>
 <text class="ink" x="60" y="104" font-size="56" letter-spacing="-1">Leonardo Uriel</text>
 <text class="muted" x="60" y="150" font-size="22" font-style="italic">I make software run where it wasn't meant to.</text>
-<g class="p p0" style="--d:0s">
- <text class="ink" x="60" y="244" font-size="24">Spotify web player</text>
- <path class="line" d="M400 238H520"/>
- <circle class="dot" cx="400" cy="238" r="4"/>
- <text class="ink dest" x="540" y="244" font-size="24">Android, in the background</text>
- <text class="acc" x="60" y="282" font-size="15">Spotiboost</text>
+<g class="row" style="--d:.2s">
+ <text class="ink o" x="60" y="226" font-size="19">Spotify web player</text>
+ <path class="line" d="M290 220H350"/>
+ <circle class="dot" cx="290" cy="220" r="3.5"/>
+ <text class="ink t" x="370" y="226" font-size="19">Android, in the background</text>
+ <text class="acc t" x="820" y="226" font-size="14" text-anchor="end">Spotiboost</text>
 </g>
-<g class="p p1" style="--d:3s">
- <text class="ink" x="60" y="244" font-size="24">Instagram reels</text>
- <path class="line" d="M400 238H520"/>
- <circle class="dot" cx="400" cy="238" r="4"/>
- <text class="ink dest" x="540" y="244" font-size="24">a lighter, faster client</text>
- <text class="acc" x="60" y="282" font-size="15">Instaboost</text>
+<g class="row" style="--d:.6s">
+ <text class="ink o" x="60" y="256" font-size="19">Instagram reels</text>
+ <path class="line" d="M290 250H350"/>
+ <circle class="dot" cx="290" cy="250" r="3.5"/>
+ <text class="ink t" x="370" y="256" font-size="19">a lighter, faster client</text>
+ <text class="acc t" x="820" y="256" font-size="14" text-anchor="end">Instaboost</text>
 </g>
-<g class="p p2" style="--d:6s">
- <text class="ink" x="60" y="244" font-size="24">Facebook</text>
- <path class="line" d="M400 238H520"/>
- <circle class="dot" cx="400" cy="238" r="4"/>
- <text class="ink dest" x="540" y="244" font-size="24">Android, without the ads</text>
- <text class="acc" x="60" y="282" font-size="15">Faceboost</text>
+<g class="row" style="--d:1.0s">
+ <text class="ink o" x="60" y="286" font-size="19">Facebook</text>
+ <path class="line" d="M290 280H350"/>
+ <circle class="dot" cx="290" cy="280" r="3.5"/>
+ <text class="ink t" x="370" y="286" font-size="19">Android, without the ads</text>
+ <text class="acc t" x="820" y="286" font-size="14" text-anchor="end">Faceboost</text>
 </g>
-<g class="p p3" style="--d:9s">
- <text class="ink" x="60" y="244" font-size="24">3DS bottom screen</text>
- <path class="line" d="M400 238H520"/>
- <circle class="dot" cx="400" cy="238" r="4"/>
- <text class="ink dest" x="540" y="244" font-size="24">a second phone</text>
- <text class="acc" x="60" y="282" font-size="15">azahar + azahar-viewer</text>
+<g class="row" style="--d:1.4s">
+ <text class="ink o" x="60" y="316" font-size="19">3DS bottom screen</text>
+ <path class="line" d="M290 310H350"/>
+ <circle class="dot" cx="290" cy="310" r="3.5"/>
+ <text class="ink t" x="370" y="316" font-size="19">a second phone</text>
+ <text class="acc t" x="820" y="316" font-size="14" text-anchor="end">azahar, azahar-viewer</text>
 </g>
-<g class="p p4" style="--d:12s">
- <text class="ink" x="60" y="244" font-size="24">Crash Team Racing</text>
- <path class="line" d="M400 238H520"/>
- <circle class="dot" cx="400" cy="238" r="4"/>
- <text class="ink dest" x="540" y="244" font-size="24">Linux, Windows, Android</text>
- <text class="acc" x="60" y="282" font-size="15">ctr-native-fusion</text>
+<g class="row" style="--d:1.8s">
+ <text class="ink o" x="60" y="346" font-size="19">Crash Team Racing</text>
+ <path class="line" d="M290 340H350"/>
+ <circle class="dot" cx="290" cy="340" r="3.5"/>
+ <text class="ink t" x="370" y="346" font-size="19">Linux, Windows, Android</text>
+ <text class="acc t" x="820" y="346" font-size="14" text-anchor="end">ctr-native-fusion</text>
 </g>
-<g class="p p5" style="--d:15s">
- <text class="ink" x="60" y="244" font-size="24">A PDF</text>
- <path class="line" d="M400 238H520"/>
- <circle class="dot" cx="400" cy="238" r="4"/>
- <text class="ink dest" x="540" y="244" font-size="24">text you can edit</text>
- <text class="acc" x="60" y="282" font-size="15">editor-pdf</text>
+<g class="row" style="--d:2.2s">
+ <text class="ink o" x="60" y="376" font-size="19">A PDF</text>
+ <path class="line" d="M290 370H350"/>
+ <circle class="dot" cx="290" cy="370" r="3.5"/>
+ <text class="ink t" x="370" y="376" font-size="19">text you can edit</text>
+ <text class="acc t" x="820" y="376" font-size="14" text-anchor="end">editor-pdf</text>
 </g>
-<g class="p p6" style="--d:18s">
- <text class="ink" x="60" y="244" font-size="24">Your terminal</text>
- <path class="line" d="M400 238H520"/>
- <circle class="dot" cx="400" cy="238" r="4"/>
- <text class="ink dest" x="540" y="244" font-size="24">see-through</text>
- <text class="acc" x="60" y="282" font-size="15">terminal-backdrop</text>
+<g class="row" style="--d:2.6s">
+ <text class="ink o" x="60" y="406" font-size="19">Your terminal</text>
+ <path class="line" d="M290 400H350"/>
+ <circle class="dot" cx="290" cy="400" r="3.5"/>
+ <text class="ink t" x="370" y="406" font-size="19">see-through</text>
+ <text class="acc t" x="820" y="406" font-size="14" text-anchor="end">terminal-backdrop</text>
 </g>
 </svg>

@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Leonardo Uriel. I make software run where it wasn't meant to." width="880">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img src="assets/header-dark.svg" alt="Leonardo Uriel. I make software run where it wasn't meant to." width="880">
 </picture>
 
 ### Android clients
