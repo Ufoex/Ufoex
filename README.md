@@ -11,3 +11,5 @@
 
 ### Tools
 [**editor-pdf**](https://github.com/Ufoex/editor-pdf) edits the text of a PDF. [**terminal-backdrop**](https://github.com/Ufoex/terminal-backdrop) gives a transparent terminal animated backgrounds.
+
+Some commits in these repos appear under [@LeoPabs](https://github.com/LeoPabs), which is also me.
